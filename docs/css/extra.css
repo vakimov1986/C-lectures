@@ -128,6 +128,12 @@
     white-space: nowrap;
 }
 
+/* Keep WPF brush previews readable within the lesson column. */
+.md-typeset img.brush-result {
+    max-width: 100%;
+    height: auto;
+}
+
 /* Execution result blocks */
 [data-md-color-scheme="default"] .md-typeset .execution-result pre {
     width: 100%;

@@ -118,6 +118,43 @@ nav:
       - DockPanel: wpf/layout/dockpanel.md
       - Canvas: wpf/layout/canvas.md
       - Властивості компонування: wpf/layout/properties.md
+    - Елементи керування:
+      - Огляд елементів: wpf/controls/index.md
+      - Спільні властивості: wpf/controls/common-properties.md
+      - Вміст і заголовки:
+        - Content і Header: wpf/controls/content-and-header.md
+        - GroupBox: wpf/controls/groupbox.md
+        - Expander: wpf/controls/expander.md
+      - Текст і введення:
+        - TextBlock: wpf/controls/textblock.md
+        - TextBox: wpf/controls/textbox.md
+        - Label: wpf/controls/label.md
+        - PasswordBox: wpf/controls/passwordbox.md
+      - Кнопки:
+        - Button: wpf/controls/button.md
+        - RepeatButton: wpf/controls/repeatbutton.md
+      - Перемикачі:
+        - ToggleButton: wpf/controls/togglebutton.md
+        - CheckBox: wpf/controls/checkbox.md
+        - RadioButton: wpf/controls/radiobutton.md
+      - Ієрархія класів: wpf/controls/class-hierarchy.md
+    - Пензлі:
+      - Огляд пензлів: wpf/brushes/index.md
+      - SolidColorBrush: wpf/brushes/solidcolorbrush.md
+      - LinearGradientBrush: wpf/brushes/lineargradientbrush.md
+      - RadialGradientBrush: wpf/brushes/radialgradientbrush.md
+      - ImageBrush: wpf/brushes/imagebrush.md
+      - DrawingBrush: wpf/brushes/drawingbrush.md
+      - VisualBrush: wpf/brushes/visualbrush.md
+      - TileMode: wpf/brushes/tilemode.md
+    - Прив’язка даних:
+      - Основи прив’язки даних: wpf/binding/index.md
+      - Режими та момент оновлення: wpf/binding/modes.md
+      - Джерело та DataContext: wpf/binding/sources.md
+      - RelativeSource: wpf/binding/relative-source.md
+      - INotifyPropertyChanged: wpf/binding/property-changed.md
+      - Форматування значень: wpf/binding/formatting.md
+      - Конвертери значень: wpf/binding/converters.md
 
   - Патерни проєктування:
     - Глава 1. SOLID:
