@@ -158,7 +158,11 @@ nav:
 
   - Патерни проєктування:
     - Глава 1. SOLID:
+        - Принцип єдиної відповідальності (SRP): patterns/chapter1/Single_Responsibility_Principle.md
         - Open/Closed principle: patterns/chapter1/Open_Closed_Principle.md
+        - Принцип підстановки Лісков (LSP): patterns/chapter1/Liskov_Substitution_Principle.md
+        - Принцип розділення інтерфейсів (ISP): patterns/chapter1/Interface_Segregation_Principle.md
+        - Принцип інверсії залежностей (DIP): patterns/chapter1/Dependency_Inversion_Principle.md
     - Глава 2. Породжуючі патерни:
         - Будівельник (Builder): patterns/chapter2/Builder.md
   
