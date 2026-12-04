@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="240" viewBox="0 0 620 240" role="img" aria-labelledby="title">
+  <title id="title">Модулі верхнього та нижнього рівнів залежать від контракту</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="620" height="240" rx="12" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#172554">
+    <rect x="30" y="18" width="270" height="64" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="165" y="44" font-size="17" font-weight="600">Верхній рівень · OrderService</text>
+    <text x="165" y="67" font-size="15">Правило підтвердження замовлення</text>
+    <rect x="320" y="18" width="270" height="64" rx="8" fill="#ffedd5" stroke="#c2410c"/>
+    <text x="455" y="44" font-size="17" font-weight="600">Нижній рівень · ConsoleNotifier</text>
+    <text x="455" y="67" font-size="15">Виведення в консоль</text>
+    <path d="M165 83v30l103 41" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M455 83v30l-103 41" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="148" y="139" font-size="14">використовує</text>
+    <text x="477" y="139" font-size="14">реалізує</text>
+    <rect x="145" y="158" width="330" height="64" rx="8" fill="#dcfce7" stroke="#15803d"/>
+    <text x="310" y="184" font-size="17" font-weight="600">Абстракція · IOrderNotifier</text>
+    <text x="310" y="207" font-size="15">Контракт надсилання повідомлення</text>
+  </g>
+</svg>
