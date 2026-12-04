@@ -149,10 +149,11 @@ nav:
       - TileMode: wpf/brushes/tilemode.md
     - Прив’язка даних:
       - Основи прив’язки даних: wpf/binding/index.md
-      - Режими та момент оновлення: wpf/binding/modes.md
-      - Джерело та DataContext: wpf/binding/sources.md
-      - RelativeSource: wpf/binding/relative-source.md
+      - Джерела прив’язки та DataContext: wpf/binding/sources.md
+      - Режими прив’язки: wpf/binding/modes.md
+      - Момент оновлення джерела: wpf/binding/update-source-trigger.md
       - INotifyPropertyChanged: wpf/binding/property-changed.md
+      - RelativeSource: wpf/binding/relative-source.md
       - Форматування значень: wpf/binding/formatting.md
       - Конвертери значень: wpf/binding/converters.md
 
